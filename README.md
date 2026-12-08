@@ -26,10 +26,11 @@ I like understanding what happens under the hood: how systems behave, why they f
 
 - **[Engram](https://github.com/Jxyden34/Engram):** refining local AI memory, reflection and reviewed project briefs.
 - **[Cosmopod OS](https://github.com/Jxyden34/cosmopod-os):** working through development images, hardware testing and update/recovery qualification.
+- **[Nexus](https://github.com/Jxyden34/Nexus):** bringing local AI to Alexa and making homelab checks available by voice.
 
-Across both, I'm focused on useful automation, clear documentation and systems I can recover when something breaks.
+Across these projects, I'm focused on useful automation, clear documentation and systems I can recover when something breaks.
 
-<sub>Focus snapshot: October 2026. The badges below pull release, version and workflow data from GitHub.</sub>
+<sub>The badges below pull release, version and workflow data from GitHub.</sub>
 
 ## Featured project · Engram
 
@@ -85,6 +86,7 @@ Across both, I'm focused on useful automation, clear documentation and systems I
 
 | Project | What it's about | Focus |
 | :--- | :--- | :--- |
+| [**Nexus**](https://github.com/Jxyden34/Nexus) | My fork of [Alexa Private AI](https://github.com/nickcoury/alexa-private-ai), with configurable, read-only Linux host checks and a job queue for voice requests. | Alexa · Hermes Agent · Python |
 | [**Endpoint remediation**](https://github.com/Jxyden34/StaleTeamsProfileRemidiation)<br>[![Endpoint remediation CI on main](https://img.shields.io/github/actions/workflow/status/Jxyden34/StaleTeamsProfileRemidiation/ci.yml?branch=main&style=flat-square&label=CI&labelColor=172334)](https://github.com/Jxyden34/StaleTeamsProfileRemidiation/actions/workflows/ci.yml) | A project proposal for detecting stale Windows profiles and safely remediating legacy Teams remnants. | PowerShell · Intune |
 | [**hindley.tech**](https://hindley.tech)<br>[![Portfolio latest update on main](https://img.shields.io/github/last-commit/Jxyden34/hindley.tech/main?style=flat-square&label=updated&labelColor=172334&color=0284c7)](https://github.com/Jxyden34/hindley.tech/commits/main/) | My portfolio, technical projects and experiments in interactive web design. | Web · Self-hosting |
 
