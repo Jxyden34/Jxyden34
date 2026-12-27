@@ -1,0 +1,42 @@
+name: Refresh profile stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 7 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/refresh-profile-stats.cjs'
+      - '.github/workflows/profile-stats.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Test and refresh cards from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/refresh-profile-stats.cjs --self-test
+          node scripts/refresh-profile-stats.cjs
+      - name: Save refreshed SVGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/profile-stats-light.svg assets/profile-stats-dark.svg assets/profile-languages-light.svg assets/profile-languages-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public profile stats"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

@@ -132,11 +132,19 @@ The projects are the visible part. Underneath, I enjoy the work that keeps them 
 ## Activity & after hours
 
 <p align="center">
-  <a href="https://github.com/Jxyden34?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Jxyden34&hide_rank=true&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7dd3fc&icon_color=a78bfa&text_color=b8c6d9" alt="Jayden's public GitHub contribution statistics" width="49%" /></a>
-  <a href="https://github.com/Jxyden34?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jxyden34&layout=compact&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=b8c6d9" alt="Languages used across Jayden's public repositories" width="49%" /></a>
+  <a href="https://github.com/Jxyden34?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-stats-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-stats-dark.svg" />
+    <img src="assets/profile-stats-dark.svg" alt="Jayden's public owned GitHub repository statistics" width="49%" />
+  </picture></a>
+  <a href="https://github.com/Jxyden34?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-languages-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-languages-dark.svg" />
+    <img src="assets/profile-languages-dark.svg" alt="Languages used across Jayden's original public repositories" width="49%" />
+  </picture></a>
 </p>
 
-<sub>Public repository stats; language percentages describe repository code, not proficiency.</sub>
+<sub>Updated weekly by GitHub Actions from public repository data. Language percentages describe code bytes in original public repositories, excluding this profile; they are not proficiency scores.</sub>
 
 ### One more thing: feed the snake.
 
