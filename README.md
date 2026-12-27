@@ -20,7 +20,7 @@ I like understanding what happens under the hood: how systems behave, why they f
 
 - **Infrastructure & reliability** — Linux and Windows, virtualisation, containers, monitoring, backups and recovery.
 - **Practical automation** — Python, PowerShell and Bash to reduce repetitive work and make problems easier to diagnose.
-- **Local AI & experiments** — self-hosted inference, useful AI integrations and the occasional simulated city.
+- **Local AI & experiments** — self-hosted inference, useful AI integrations and voice-driven homelab monitoring.
 
 ## Currently building
 
@@ -70,23 +70,22 @@ Across these projects, I'm focused on useful automation, clear documentation and
 <sub>Development version and repository checks; image and hardware qualification are ongoing.</sub>
 
 <p>
-<a href="https://github.com/Jxyden34/Axiom-City">
+<a href="https://github.com/Jxyden34/Nexus">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-axiom-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-axiom-dark.svg" />
-    <img src="assets/project-axiom-dark.svg" alt="Explore Axiom City — an experimental city simulation powered by local AI" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-nexus-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-nexus-dark.svg" />
+    <img src="assets/project-nexus-dark.svg" alt="Explore Nexus: self-hosted AI voice assistant and read-only homelab monitoring" width="100%" />
   </picture>
 </a>
 
 </p>
 
-[![Axiom City latest update on main](https://img.shields.io/github/last-commit/Jxyden34/Axiom-City/main?style=flat-square&label=updated&labelColor=172334&color=047857)](https://github.com/Jxyden34/Axiom-City/commits/main/)
+[![Nexus latest update on main](https://img.shields.io/github/last-commit/Jxyden34/Nexus/main?style=flat-square&label=updated&labelColor=172334&color=047857)](https://github.com/Jxyden34/Nexus/commits/main/)
 
-<sub>Experimental project. No published release or build workflow yet.</sub>
+[**Nexus**](https://github.com/Jxyden34/Nexus) is my fork of [Alexa Private AI](https://github.com/nickcoury/alexa-private-ai), connecting Alexa to Hermes Agent and local AI with configurable read-only Linux monitoring and a background job queue.
 
 | Project | What it's about | Focus |
 | :--- | :--- | :--- |
-| [**Nexus**](https://github.com/Jxyden34/Nexus) | My fork of [Alexa Private AI](https://github.com/nickcoury/alexa-private-ai), with configurable, read-only Linux host checks and a job queue for voice requests. | Alexa · Hermes Agent · Python |
 | [**Endpoint remediation**](https://github.com/Jxyden34/StaleTeamsProfileRemidiation)<br>[![Endpoint remediation CI on main](https://img.shields.io/github/actions/workflow/status/Jxyden34/StaleTeamsProfileRemidiation/ci.yml?branch=main&style=flat-square&label=CI&labelColor=172334)](https://github.com/Jxyden34/StaleTeamsProfileRemidiation/actions/workflows/ci.yml) | A project proposal for detecting stale Windows profiles and safely remediating legacy Teams remnants. | PowerShell · Intune |
 | [**hindley.tech**](https://hindley.tech)<br>[![Portfolio latest update on main](https://img.shields.io/github/last-commit/Jxyden34/hindley.tech/main?style=flat-square&label=updated&labelColor=172334&color=0284c7)](https://github.com/Jxyden34/hindley.tech/commits/main/) | My portfolio, technical projects and experiments in interactive web design. | Web · Self-hosting |
 
